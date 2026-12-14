@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Каталог автомобилей</string>
+
+    <!-- Главный экран -->
+    <string name="search_hint">Поиск марки...</string>
+    <string name="choose_model">Выберите модель</string>
+    <string name="author_info">Информация об авторе</string>
+
+    <!-- Экран автора -->
+    <string name="author_avatar_desc">Аватар студента</string>
+    <string name="back">Назад</string>
+    <string name="author_full_text">Индивидуальный проект на тему «Каталог автомобилей» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Гурьев Даниил группы 407ИС. Руководитель проекта Кусков Фёдор Витальевич.</string>
+</resources>
